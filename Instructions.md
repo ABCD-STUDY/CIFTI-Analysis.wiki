@@ -1,0 +1,3 @@
+You will also need the standard Freesurfer templates (installed as part of Freesurfer), and some other templates that can be downloaded here...
+
+[http://brainvis.wustl.edu/workbench/standard_mesh_atlases.zip](http://brainvis.wustl.edu/workbench/standard_mesh_atlases.zip)
